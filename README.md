@@ -1,16 +1,36 @@
-## Hi there 👋
+<h1 align="center">Halo, saya Ernawan 👋</h1>
 
-<!--
-**WANID01/WANID01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Mencoba, membuat, dan terus belajar.</b><br>
+  <a href="https://github.com/WANID01">GitHub @WANID01</a>
+</p>
 
-Here are some ideas to get you started:
+<table>
+  <tr>
+    <td width="60%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=WANID01&show_icons=true&theme=tokyonight&hide_border=true" alt="Statistik GitHub WANID01" width="100%">
+      <br>
+      <img src="https://streak-stats.demolab.com?user=WANID01&theme=tokyonight&hide_border=true" alt="Streak kontribusi GitHub WANID01" width="100%">
+    </td>
+    <td width="40%" align="center">
+      <img src="https://i.postimg.cc/Ssb8FMtm/ce88341869271dbb144e80633543a29e.png" alt="Foto profil Ernawan" width="100%">
+    </td>
+  </tr>
+</table>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+<img src="https://i.postimg.cc/FRxYMnLC/minat.png">
+
+### 👋 Tentang Saya
+
+Akun GitHub kedua saya ini menjadi tempat untuk bereksperimen, berbagi proyek,
+dan belajar hal-hal baru. ✨
+
+- 🎮 **Minat:** Minecraft, bot Discord dengan Discord.js, dan animasi menggunakan JavaScript.
+- 🛠️ **Proyek:** Beberapa masih dalam proses dan belum selesai.
+- 🚀 **Ke depannya:** Saya ingin lebih aktif mengembangkan proyek-proyek tersebut.
+
+---
+
+<p align="center"><i>Terima kasih sudah berkunjung — semoga ada proyek menarik yang bisa kita buat bersama.</i></p>
