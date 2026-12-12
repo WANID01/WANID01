@@ -20,7 +20,7 @@
 
 ---
 
-<img src="https://i.postimg.cc/FRxYMnLC/minat.png">
+<img src="https://i.postimg.cc/TPLSNZZY/minats.png">
 
 ### 👋 Tentang Saya
 
