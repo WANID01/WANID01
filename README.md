@@ -1,11 +1,11 @@
-<h1 align="center">Halo, saya Ernawan 👋</h1>
+<h1 align="left">Halo, saya Ernawan 👋</h1>
 
-<p align="center">
+<p align="left">
   <b>Mencoba, membuat, dan terus belajar.</b><br>
   <a href="https://github.com/WANID01">GitHub @WANID01</a>
 </p>
 
-<table>
+<table width="100%">
   <tr>
     <td width="60%" align="center">
       <img src="https://github-readme-stats.vercel.app/api?username=WANID01&show_icons=true&theme=tokyonight&hide_border=true" alt="Statistik GitHub WANID01" width="100%">
@@ -20,7 +20,7 @@
 
 ---
 
-<img src="https://i.postimg.cc/3wQCc0M7/untitled-(1).png">
+<img src="https://i.postimg.cc/3wQCc0M7/untitled-(1).png" alt="Project preview" width="100%">
 
 ### 👋 Tentang Saya
 
