@@ -13,14 +13,14 @@
       <img src="https://streak-stats.demolab.com?user=WANID01&theme=tokyonight&hide_border=true" alt="Streak kontribusi GitHub WANID01" width="100%">
     </td>
     <td width="40%" align="center">
-      <img src="https://i.postimg.cc/Ssb8FMtm/ce88341869271dbb144e80633543a29e.png" alt="Foto profil Ernawan" width="100%">
+      <img src="https://i.postimg.cc/zvhT7qdg/untitled-(2).png" alt="Foto profil Ernawan" width="100%">
     </td>
   </tr>
 </table>
 
 ---
 
-<img src="https://i.postimg.cc/TPLSNZZY/minats.png">
+<img src="https://i.postimg.cc/3wQCc0M7/untitled-(1).png">
 
 ### 👋 Tentang Saya
 
