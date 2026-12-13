@@ -1,6 +1,6 @@
-<h1 align="left">Halo, saya Ernawan 👋</h1>
+<h1 align="center">Halo, saya Ernawan 👋</h1>
 
-<p align="left">
+<p align="center">
   <b>Mencoba, membuat, dan terus belajar.</b><br>
   <a href="https://github.com/WANID01">GitHub @WANID01</a>
 </p>
@@ -13,14 +13,14 @@
       <img src="https://streak-stats.demolab.com?user=WANID01&theme=tokyonight&hide_border=true" alt="Streak kontribusi GitHub WANID01" width="100%">
     </td>
     <td width="40%" align="center">
-      <img src="https://i.postimg.cc/zvhT7qdg/untitled-(2).png" alt="Foto profil Ernawan" width="100%">
+      <img src="./assets/profile.png" alt="Foto profil Ernawan" width="100%">
     </td>
   </tr>
 </table>
 
 ---
 
-<img src="https://i.postimg.cc/3wQCc0M7/untitled-(1).png" alt="Project preview" width="100%">
+<img src="./assets/minat.png" alt="Project dan minat Ernawan" width="100%">
 
 ### 👋 Tentang Saya
 
